@@ -1,11 +1,212 @@
 :root{
-    --body-bg:;
+    --body-bg:rgb(249, 249, 249);
+    --heading-clr:hsl(210, 10%, 33%);
+    --p-clr:hsl(201, 11%, 66%);
+    --IOS-btn-bg:hsl(171, 66%, 44%);
+    --Mac-btn-bg:hsl(233, 100%, 69%);
 }
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.7;
 }
 body{
-    
+    background-color:var(--body-bg);
+}
+/*header Section*/
+header {
+    height: 100vh;
+    text-align: center;
+    background-image: url(../clipboard-landing-page-master/images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+}
+header .container{
+    width: 37%;
+    line-height: 1.5;
+}
+header .container h1{
+    font-size: 36px;
+    color: var(--heading-clr);
+    margin-bottom: 10px;
+}
+header .container p{
+    color: var(--p-clr);
+    margin-bottom: 30px;
+}
+button:nth-child(1){
+    background-color:var(--IOS-btn-bg) ;
+}
+button:nth-child(2){
+    background-color: var(--Mac-btn-bg);
+    margin-left: 25px;
+}
+button{
+    padding: 16px;
+    width: 200px;
+    color: var(--body-bg);
+    border-radius: 25px;
+    border: none;
+    transition: all 300ms linear;
+}
+/*Section One*/
+.section-one , .section-two , .section-three {
+    height: 100vh;
+    padding-top: 50px;
+}
+h2{
+    text-align: center;
+    color: var(--heading-clr);
+    font-size: 30px;
+    width: 60%;
+    margin: 20px auto 0px;
+}
+h2+p{
+    color: var(--p-clr);
+    width: 39%;
+    margin: auto;
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 50px;
+}
+.section-one,header{
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+.section-one .container{
+    display: flex;
+    width: 100%;
+    height: 70%;
+    gap: 20px;
+}
+.section-one .img {
+    width: 50%;
+    height: 100%;
+    margin-left: -30px;
+}
+.section-one .img img{
+    height: 100%;
+    width: 90%;
+}
+.text{
+    width: 25%;
+    margin: 50px 0;
+}
+.text h3{
+    color: var(--heading-clr);
+    margin-bottom:5px ;
+    font-weight:bold ;
+    text-align: center;
+}
+.text p{
+    color: var(--p-clr);
+    margin-bottom: 50px;
+    text-align: center;
+}
+/*Section Two*/
+.section-two .img{
+    width: 60%;
+    height: 80%;
+    margin: auto;
+}
+.section-two .img img{
+    width: 100%;
+    height: 100%;
+}
+/*Section Three*/
+.section-three .container-one , 
+.section-three .container-two{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;    
+}
+.section-three .container-two{
+    margin-top: 50px;
+    padding-top: 50px;
+}
+.section-three .container-one .section{
+    width: 25%;
+    text-align: center;
+}
+.section-three .container-one .section img{
+    margin-bottom: 20px;
+}
+.section-three .container-one .section h3{
+    color: var(--heading-clr);
+    margin-bottom: 10px;
+}
+.section-three .container-one .section p{
+    color: var(--p-clr);
+}
+/*Section Four*/
+.section-four{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+    height: 65vh;
+}
+.section-four .special p{
+    color: var(--p-clr);
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 50px;
+}
+/*Footer*/
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #eaf1f5;
+    height: 100px;
+    padding: 20px 40px;
+}
+footer .img{
+    width: 50px;
+    height: 50px;
+}
+footer .links{
+    width: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding-top: 10px;
+}
+footer a{
+    text-decoration: none;
+    color: var(--p-clr);
+    transition: all 0.3s linear;
+}
+footer .social-media{
+    display: flex;
+    gap: 20px;
+    padding-top: 10px;
+}
+footer .social-media i{
+    font-size:30px ;
+    transition: 300ms linear color;
+}
+button:first-child:hover{
+    box-shadow: 5px 5px 15px var(--IOS-btn-bg);
+}
+button:nth-child(2):hover{
+    box-shadow: 5px 5px 15px var(--Mac-btn-bg);
+}
+a:hover{
+    color: var(--IOS-btn-bg);
+}
+footer .social-media i:hover{
+    color: var(--IOS-btn-bg);
 }
